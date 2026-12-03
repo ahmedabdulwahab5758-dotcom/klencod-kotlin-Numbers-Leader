@@ -1,4 +1,4 @@
-package com.numbersinyou.mayapp
+package com.numbersleader.com
 
 import android.app.Activity
 import android.content.ClipData
@@ -48,7 +48,6 @@ class MainActivity : Activity() {
         tvCurrent = findViewById(R.id.tvCurrent)
         btnAuto   = findViewById(R.id.btnAuto)
 
-        // إعدادات WebView
         val s = webView.settings
         s.javaScriptEnabled = true
         s.domStorageEnabled = true
@@ -138,7 +137,6 @@ class MainActivity : Activity() {
         }
     }
 
-    // يفك ترميز JSON string القادم من evaluateJavascript
     private fun decodeJs(raw: String): String {
         var s = raw
         if (s.startsWith("\"") && s.endsWith("\"")) {
