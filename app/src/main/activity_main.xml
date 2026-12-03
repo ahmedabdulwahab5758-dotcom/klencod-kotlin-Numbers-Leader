@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0D0B14">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="◈ Number Tool"
+            android:textColor="#A78BFA"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvCurrent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="الرقم الحالي: —"
+            android:textColor="#9D94B8"
+            android:textSize="11sp"
+            android:fontFamily="monospace" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvCode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="10dp"
+        android:padding="12dp"
+        android:gravity="center"
+        android:text="— — —"
+        android:textColor="#22C55E"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:background="#15321F" />
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="10dp"
+        android:padding="6dp"
+        android:textColor="#9D94B8"
+        android:textSize="10sp"
+        android:fontFamily="monospace"
+        android:background="#0A0812"
+        android:text="› جاهز" />
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="10dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnSite1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="receive-smss"
+                android:textSize="10sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#6D28D9"
+                android:layout_marginEnd="4dp" />
+
+            <Button
+                android:id="@+id/btnSite2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="quackr"
+                android:textSize="10sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#6D28D9"
+                android:layout_marginEnd="4dp" />
+
+            <Button
+                android:id="@+id/btnSite3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="sms24"
+                android:textSize="10sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#6D28D9"
+                android:layout_marginEnd="4dp" />
+
+            <Button
+                android:id="@+id/btnSite4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="receive-sms-online"
+                android:textSize="10sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#6D28D9" />
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <WebView
+        android:id="@+id/webView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="4dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="6dp"
+        android:background="#16121F">
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="3dp"
+            android:text="◀"
+            android:textSize="14sp"
+            android:textColor="#A78BFA"
+            android:backgroundTint="#1E1930" />
+
+        <Button
+            android:id="@+id/btnRefresh"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="3dp"
+            android:text="⟳"
+            android:textSize="14sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#7C3AED" />
+
+        <Button
+            android:id="@+id/btnAuto"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="2"
+            android:layout_marginEnd="3dp"
+            android:text="مراقبة: متوقفة"
+            android:textSize="10sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#EF4444" />
+
+        <Button
+            android:id="@+id/btnCopyCode"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="2"
+            android:text="نسخ"
+            android:textSize="11sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#22C55E" />
+    </LinearLayout>
+
+</LinearLayout>
